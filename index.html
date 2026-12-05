@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pizzarella, cinque tavole per la giuria di Messina in Tasca.">
+  <link rel="icon" href="./media/pizzarella.png">
+  <title>Messina, un Vanto alla volta | Pizzarella</title>
+  <script type="module" crossorigin src="./assets/index-BdnHD0C1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-wsLrER-o.css">
+</head>
+<body>
+  <a class="skip" href="#tavola-1">Vai alle tavole</a>
+  
+
+  <main id="tavole">
+    <section class="slide cover" id="tavola-1" data-time="0:00–0:40" aria-labelledby="titolo-1">
+      <div class="sheet cover-sheet">
+        <div class="cover-copy vignette">
+          <div class="slug"><span>Dal feed al locale</span></div>
+          <h1 id="titolo-1" tabindex="-1"><span>Messina,</span><span class="title-accent">un Vanto</span><span>alla volta</span></h1>
+          <p>Chi arriva a Messina vede cosa hanno mangiato gli altri, quanto hanno pagato e dove trovare il locale.</p>
+          <p class="caption cover-caption">Dal Vanto alla scheda del posto.</p>
+        </div>
+
+        <div class="cover-art vignette">
+          <div class="city-panel ink-frame">
+            <img class="city-image" src="./media/messina.jpg" alt="Messina e il suo porto visti dalla chiesa di Montalto">
+            <span class="place-caption">MESSINA / VISTA DA MONTALTO</span>
+          </div>
+          <div class="cover-stills">
+            <figure class="still still-feed">
+              <img src="./media/feed.png" alt="Vanto dalla Demo con foto del piatto, nome, prezzo e locale">
+              <figcaption class="caption">Il Vanto</figcaption>
+            </figure>
+            <figure class="still still-venue">
+              <img src="./media/locale.png" alt="Scheda del locale aperta dalla Demo">
+              <figcaption class="caption">La scheda del locale</figcaption>
+            </figure>
+          </div>
+          <small class="evidence">Schermate dell’app con dati Demo</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide ar-slide" id="tavola-2" data-time="0:40–2:10" aria-labelledby="titolo-2">
+      <div class="sheet feature-sheet">
+        <div class="feature-copy vignette">
+          <div class="slug"><span>Mappa AR</span></div>
+          <h2 id="titolo-2" tabindex="-1">Il locale<br> nell’inquadratura</h2>
+          <dl class="sensor-list">
+            <div><dt>GPS</dt><dd>Dalla posizione l’app calcola distanza e direzione dei locali entro 500 m.</dd></div>
+            <div><dt>Bussola</dt><dd>Indica dove punta il telefono. La differenza fra i due angoli sposta l’etichetta sulla strada.</dd></div>
+          </dl>
+        </div>
+        <figure class="ar-panel vignette" id="simulazione" aria-labelledby="sim-title">
+          <div class="ar-top"><figcaption id="sim-title" class="caption">Simulazione</figcaption><span>Strada e dati dimostrativi</span></div>
+          <div class="ar-stage" id="ar-stage" data-renderer="2d">
+            <div id="ar-webgl" aria-hidden="true"></div>
+            <div class="phone-2d" aria-hidden="true">
+              <canvas id="ar-screen" width="1000" height="470"></canvas>
+              <span class="phone-speaker"></span>
+            </div>
+
+          </div>
+          <p class="ar-print">Esempio. Il locale è a 70° e 180 m. Con il telefono a 55°, l’etichetta appare 15° a destra.</p>
+          <div class="ar-controls">
+            <div class="ar-readings">
+              <span>Locale <b>70° / 180 m</b></span>
+              <span>Telefono <output id="heading-value" for="heading">55°</output></span>
+            </div>
+            <div class="ar-inputs">
+              <button id="turn-left" type="button" aria-label="Ruota il telefono a sinistra">−</button>
+              <input id="heading" type="range" min="0" max="140" step="1" value="55" aria-label="Direzione del telefono" aria-describedby="ar-help ar-position">
+              <button id="turn-right" type="button" aria-label="Ruota il telefono a destra">+</button>
+              <button id="reset-heading" type="button">Ripristina</button>
+            </div>
+            <p class="ar-help" id="ar-help">Trascina il telefono o usa ← e → sul cursore.</p>
+            <p class="ar-position" id="ar-position" aria-live="polite">Etichetta 15° a destra.</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide capture-slide" id="tavola-3" data-time="2:10–3:25" aria-labelledby="titolo-3">
+      <div class="sheet capture-sheet">
+        <div class="feature-copy vignette">
+          <div class="slug"><span>Scatto guidato</span></div>
+          <h2 id="titolo-3" tabindex="-1">Lo scatto aspetta<br> due segnali</h2>
+          <p>Il telefono deve essere allineato e stabile. Lo scatto parte quando entrambe le letture restano entro soglia per <strong>400 ms</strong>.</p>
+          <p class="caption live-caption">Prova dal vivo sul telefono</p>
+          <p class="live-path">Pubblica / Fotocamera / Scatto guidato</p>
+        </div>
+        <div class="signal-board vignette" role="group" aria-label="Condizioni dello scatto guidato">
+          <div class="signals">
+            <div class="signal signal-tilt">
+              <div class="signal-art tilt-art" aria-hidden="true"><i></i><i></i><b></b></div>
+              <div><h3>Accelerometro</h3><p>Inclinazione entro soglia</p></div>
+            </div>
+            <div class="signal signal-spin">
+              <div class="signal-art spin-art" aria-hidden="true"><i></i><i></i><b></b></div>
+              <div><h3>Giroscopio</h3><p>Rotazione entro soglia</p></div>
+            </div>
+          </div>
+          <div class="exposure">
+            <strong>400 <span>ms</span></strong>
+            <p>Entrambi entro soglia</p>
+            <p class="exposure-result">Scatto automatico</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide shake-slide" id="tavola-4" data-time="3:25–4:30" aria-labelledby="titolo-4">
+      <div class="sheet feature-sheet">
+        <div class="feature-copy vignette">
+          <div class="slug"><span>Shake &amp; Find</span></div>
+          <h2 id="titolo-4" tabindex="-1">Scuoti e trova<br> un posto vicino</h2>
+          <dl class="sensor-list">
+            <div><dt>Accelerometro</dt><dd>Rileva la scossa e avvia la ricerca.</dd></div>
+            <div><dt>GPS</dt><dd>Dalla posizione il server ordina fino a cinque locali pubblicati entro 5 km, dal più vicino.</dd></div>
+          </dl>
+        </div>
+        <figure class="shake-art vignette">
+          <div class="shake-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="shake-device">
+            <img src="./media/shake.png" alt="Ritaglio della schermata Shake con l’istruzione per scuotere il telefono o usare il pulsante centrale">
+          </div>
+          <figcaption class="caption">Il comando Shake nell’app</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide closing" id="tavola-5" data-time="4:30–5:00" aria-labelledby="titolo-5">
+      <div class="sheet closing-sheet">
+        <div class="close-city vignette ink-frame" aria-hidden="true">
+          <img class="city-image" src="./media/porto.jpg" alt="">
+          <span class="place-caption">MESSINA / FORTE DEL SANTISSIMO SALVATORE</span>
+        </div>
+        <div class="feature-copy closing-copy vignette">
+          <div class="slug"><span>Chi visita Messina</span></div>
+          <h2 id="titolo-5" tabindex="-1">Dal piatto visto<br> al posto scelto</h2>
+          <p>Quando sei a Messina, puoi scegliere dove fermarti vedendo il piatto, il prezzo pagato e la strada per arrivarci.</p>
+          <details class="questions">
+            <summary>Domande e fonti</summary>
+            <div class="questions-body">
+              <p><strong>Permessi.</strong> L’app chiede la posizione per le funzioni che la usano. Per la vista AR chiede anche la fotocamera. Senza i permessi AR resta l’elenco dei locali.</p>
+              <p><strong>Catalogo.</strong> Indirizzario del Comune di Messina, Overture Maps e OpenStreetMap. Mappa in Produzione con MapLibre e tessere OpenFreeMap.</p>
+              <p><strong>Riferimenti nel progetto.</strong> <code>README.md</code>, <code>docs/hackathon/guida-presentazione.md</code> e <code>docs/catalogo-messina.md</code>.</p>
+              <p class="build-info">Versione app e data di questa build nel riquadro a schermo.</p>
+              <p class="credits">Foto di Messina in bicromia. <a href="https://commons.wikimedia.org/wiki/File:Panorama_di_Messina_dalla_chiesa_di_Montalto.jpg">Montalto, Donniedarko1983</a> e <a href="https://commons.wikimedia.org/wiki/File:7_Messina_porto_100917.jpg">Forte del Santissimo Salvatore, NAC</a>. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+              <p class="credits">Foto Demo. <a href="https://commons.wikimedia.org/wiki/File:Granite_con_brioche.jpg">Granite con brioche, Rollopack</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>). <a href="https://commons.wikimedia.org/wiki/File:Arancini_002.jpg">Arancini 002, G. Melfi</a> (pubblico dominio).</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dock" aria-label="Controlli della presentazione">
+    <a class="brand" href="#tavola-1" aria-label="Pizzarella, prima tavola">
+        <img src="./media/pizzarella.png" alt="" width="42" height="42">
+        <span>Pizzarella<small>Messina in Tasca</small></span>
+      </a>
+    <nav class="dock-inner" aria-label="Tavole">
+      <button id="previous" type="button" aria-label="Tavola precedente"><span aria-hidden="true">←</span><span class="dock-label">Indietro</span></button>
+      <div class="pages">
+        <a href="#tavola-1" aria-label="1. Dal feed al locale" aria-current="step">1</a>
+        <a href="#tavola-2" aria-label="2. Mappa AR">2</a>
+        <a href="#tavola-3" aria-label="3. Scatto guidato">3</a>
+        <a href="#tavola-4" aria-label="4. Shake &amp; Find">4</a>
+        <a href="#tavola-5" aria-label="5. Chi visita Messina">5</a>
+      </div>
+      <button id="next" type="button" aria-label="Tavola successiva"><span class="dock-label">Avanti</span><span aria-hidden="true">→</span></button>
+    </nav>
+    <div class="dock-tools"><span id="pitch-time" aria-label="Tempo previsto"></span><div class="masthead-actions">
+        <button id="presenter" type="button" aria-pressed="false">Modalità relatore</button>
+        <button id="fullscreen" type="button" aria-label="Schermo intero" title="Schermo intero (F)">
+          <span aria-hidden="true">⛶</span><span class="fullscreen-label">Schermo intero</span>
+        </button>
+      </div></div>
+    <p id="navigation-status" class="sr-only" aria-live="polite"></p>
+    <p id="fullscreen-status" class="fullscreen-status" role="status" hidden></p>
+  </footer>
+</body>
+</html>
